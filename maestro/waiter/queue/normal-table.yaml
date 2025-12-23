@@ -1,0 +1,16 @@
+appId: com.pizzaovi.app
+---
+- assertVisible:
+      id: "table-option-Available-1"
+      index: 0
+- tapOn:
+      id: "table-option-Available-1"
+      index: 0
+- scrollUntilVisible:
+      element:
+          id: "assign-button-true-${output.user.username}"
+      speed: 50
+- tapOn:
+      id: "assign-button-true-${output.user.username}"
+      index: 0
+- tapOn: "Home"

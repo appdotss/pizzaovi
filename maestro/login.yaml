@@ -1,0 +1,17 @@
+appId: com.pizzaovi.app
+---
+- launchApp
+- assertVisible: "Who we are?"
+- assertVisible:
+          id: "login-text"
+- tapOn:
+          id: "login-text"
+- tapOn:
+          id: "email-input"
+- inputText: "tom.fl@gmail.com"
+- tapOn:
+          id: "password-input"
+- inputText: "123456"
+- hideKeyboard
+- tapOn:
+          id: "login-btn"

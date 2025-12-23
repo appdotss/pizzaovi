@@ -1,0 +1,6 @@
+appId: com.pizzaovi.app
+---
+- launchApp
+# - runFlow: ../login.yaml
+- runFlow: ../select-restaurant.yaml
+- runFlow: manager.yaml

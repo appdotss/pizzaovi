@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "973055429797",
+    "project_id": "pizzaovi-392b7",
+    "storage_bucket": "pizzaovi-392b7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:973055429797:android:3cc8e8ece9d1ca4702d14c",
+        "android_client_info": {
+          "package_name": "com.pizzaovi.newpizzaovi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfxqRJ76GUKlNcmpcmg2erjWY1q4FuZb0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:973055429797:android:432c9d4f51b9243902d14c",
+        "android_client_info": {
+          "package_name": "com.pizzaovi.pizzaovi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfxqRJ76GUKlNcmpcmg2erjWY1q4FuZb0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

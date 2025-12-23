@@ -1,0 +1,13 @@
+diff --git a/node_modules/react-native-star-io-fork/src/StarIO10ErrorFactory.ts b/node_modules/react-native-star-io-fork/src/StarIO10ErrorFactory.ts
+index 10102f6..c200e41 100644
+--- a/node_modules/react-native-star-io-fork/src/StarIO10ErrorFactory.ts
++++ b/node_modules/react-native-star-io-fork/src/StarIO10ErrorFactory.ts
+@@ -29,7 +29,7 @@ export class StarIO10ErrorFactory {
+             error = new StarIO10UnknownError("Failed to create Error.");
+         }
+         finally {
+-            await NativeModules.StarIO10ErrorWrapper.dispose(identifier);
++            if (identifier) { await NativeModules.StarIO10ErrorWrapper.dispose(identifier); }
+         }
+ 
+         return error;

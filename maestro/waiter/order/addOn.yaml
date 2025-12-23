@@ -1,0 +1,14 @@
+appId: com.pizzaovi.app
+---
+- tapOn:
+    id: "order-item-addon-add-btn"
+    index: 0
+- repeat:
+    while:
+      notVisible:
+        id: "addon-add-btn"
+    commands:
+      - tapOn:
+          id: "addon-next-btn"
+- tapOn:
+    id: "addon-add-btn"

@@ -1,0 +1,8 @@
+appId: com.pizzaovi.app
+---
+- extendedWaitUntil:
+    visible:
+      id: "restaurant-card-0"
+    timeout: 10000
+- tapOn:
+    id: "restaurant-card-0"

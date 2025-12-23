@@ -1,0 +1,46 @@
+appId: com.pizzaovi.app
+---
+- evalScript: ${output.IsMerge = false}
+- evalScript: ${output.counter = -1}
+- tapOn:
+    id: "merge-btn"
+    index: 0
+- repeat:
+    while:
+      true: ${output.IsMerge == false && output.counter < maestro.copiedText}
+    commands:
+      - evalScript: ${output.counter = output.counter + 1}
+      - runFlow:
+          when:
+            visible:
+              id: "table-option-Available-0"
+              index: ${output.counter}
+          commands:
+            - scrollUntilVisible:
+                element:
+                  id: "table-option-Available-0"
+                  index: ${output.counter}
+                speed: 50
+            - tapOn:
+                id: "table-option-Available-0"
+                index: ${output.counter}
+            - runFlow:
+                when:
+                  visible:
+                    id: "merge-success-1"
+                commands:
+                  - evalScript: ${output.IsMerge = true}
+                  - scrollUntilVisible:
+                      element:
+                        id: "assign-button-true-${output.user.username}"
+                      speed: 50
+                  - tapOn:
+                      id: "assign-button-true-${output.user.username}"
+                  - tapOn: "Home"
+- runFlow:
+    when:
+      notVisible:
+        id: "assign-button-true-${output.user.username}"
+      label: "test failed because no more tables are available"
+    commands:
+      - tapOn: "Home"

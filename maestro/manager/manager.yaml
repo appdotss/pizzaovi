@@ -1,0 +1,22 @@
+appId: com.pizzaovi.app
+---
+- evalScript: ${output.counter = 1}
+- evalScript: ${output.found = false}
+- repeat:
+    while:
+      true: ${output.counter < 4 && output.found === false}
+    commands:
+      - scrollUntilVisible:
+          element:
+            id: "order-tab-${Math.floor(output.counter)}"
+          speed: 50
+          direction: LEFT
+      - tapOn:
+          id: "order-tab-${Math.floor(output.counter)}"
+      - evalScript: ${output.counter = output.counter + 1}
+      - runFlow:
+          when:
+            notVisible:
+              text: "No orders found"
+          commands:
+            - evalScript: ${output.found = true}

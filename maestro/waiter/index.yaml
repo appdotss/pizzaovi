@@ -1,0 +1,8 @@
+appId: com.pizzaovi.app
+---
+- launchApp
+# - runFlow: ../login.yaml
+# - runFlow: ../select-restaurant.yaml
+- runFlow: add-customer.yaml
+- runFlow: queue/index.yaml
+# - runFlow: create-order.yaml

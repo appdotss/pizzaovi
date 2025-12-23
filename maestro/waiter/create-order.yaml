@@ -1,0 +1,19 @@
+appId: com.pizzaovi.app
+---
+- tapOn:
+        id: "create-order"
+- runFlow:
+        when:
+              visible:
+                    id: "order-product"
+        file: order/simple.yaml
+- runFlow:
+        when:
+              visible:
+                    id: "order-item"
+        file: order/sub.yaml
+
+- assertVisible:
+        id: "cart-fab"
+- tapOn:
+        id: "cart-fab"

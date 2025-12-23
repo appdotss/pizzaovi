@@ -1,0 +1,18 @@
+appId: com.pizzaovi.app
+---
+- tapOn:
+      id: "order-item"
+      index: 3
+- runFlow:
+      when:
+          visible:
+              id: "order-item-sub-add-btn"
+              index: 0
+      commands:
+          - tapOn:
+                id: "order-item-sub-add-btn"
+- runFlow:
+      when:
+          visible:
+              id: "order-item-addon-add-btn"
+      file: addOn.yaml

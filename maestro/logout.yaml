@@ -1,0 +1,13 @@
+appId: com.pizzaovi.app
+---
+- launchApp
+- assertVisible:
+        id: "logout-btn"
+- tapOn:
+        id: "logout-btn"
+- assertVisible:
+        id: "right-btn"
+- tapOn:
+        id: "right-btn"
+- assertVisible: "App: Logout"
+- tapOn: "App: Logout"

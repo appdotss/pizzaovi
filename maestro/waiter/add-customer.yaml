@@ -1,0 +1,24 @@
+appId: com.pizzaovi.app
+---
+- runScript: "../script/fetchUser.js"
+- evalScript: ${console.log(JSON.stringify(output))}
+- extendedWaitUntil:
+          visible: "Add Customer"
+          timeout: 10000
+- tapOn: "Add Customer"
+- tapOn:
+          id: "name-input"
+- inputText: ${output.user.username}
+- tapOn:
+          id: "phone-input"
+- inputRandomNumber:
+          length: 10
+- tapOn:
+          id: "email-input"
+- inputText: ${output.user.email}
+- tapOn:
+          id: "peopleCount-input"
+- eraseText
+- inputText: ${output.user.partySize}
+- assertVisible: "Add to Queue"
+- tapOn: "Add to Queue"

@@ -1,0 +1,28 @@
+appId: com.pizzaovi.app
+---
+- extendedWaitUntil:
+    visible:
+      text: "Queue"
+    timeout: 10000
+- tapOn: "Queue"
+- scrollUntilVisible:
+    element:
+      id: "queue-card-${output.user.username}"
+    speed: 50
+- tapOn: ${output.user.username}
+- scrollUntilVisible:
+    element:
+      id: "assign-button-text"
+    speed: 50
+- copyTextFrom:
+    id: "table-count"
+- runFlow:
+    when:
+      visible:
+        id: "table-option-Available-1"
+    file: normal-table.yaml
+- runFlow:
+    when:
+      visible:
+        id: "table-option-Available-0"
+    file: merge-table.yaml

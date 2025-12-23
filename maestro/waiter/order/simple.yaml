@@ -1,0 +1,4 @@
+appId: com.pizzaovi.app
+---
+- tapOn:
+      id: "order-product-add-btn"
